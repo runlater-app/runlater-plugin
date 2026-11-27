@@ -38,7 +38,9 @@ Then run `/mcp` and sign in. [Setup for claude.ai, Cursor, VS Code, Codex and Wi
 
 ## Tools
 
-`schedule_get_request`, `schedule_send_request`, `list_schedules`, `get_schedule`, `run_now`, `pause_schedule`, `resume_schedule`, `delete_schedule`, `account_status`
+`preview_schedule`, `schedule_get_request`, `schedule_send_request`, `list_schedules`, `get_schedule`, `run_now`, `pause_schedule`, `resume_schedule`, `delete_schedule`, `account_status`
+
+Before anything is created, the skill calls `preview_schedule` and shows you the method, the URL, when it runs in plain words, the next three run times and the time zone, then waits for your yes.
 
 ## Pricing
 
