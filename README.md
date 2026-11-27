@@ -1,5 +1,7 @@
 # RunLater plugin
 
+[![RunLater MCP connector](https://glama.ai/mcp/connectors/app.runlater/runlater/badges/score.svg)](https://glama.ai/mcp/connectors/app.runlater/runlater)
+
 Call any URL at an exact time or on a cron schedule from your coding agent. [RunLater](https://runlater.app) retries failures and keeps a log of each run's status code, timing and response.
 
 This repository holds the plugin config and agent skill. The MCP server is hosted at `https://runlater.app/api/mcp`.
